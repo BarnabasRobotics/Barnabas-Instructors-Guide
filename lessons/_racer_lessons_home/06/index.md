@@ -30,9 +30,10 @@ In this section we will explore how continuous servo motors are controlled.  Top
 - How to trigger motion using your button
 - How to change the speed of your servo motors
 
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 <div markdown="1">
 
-**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
 
 ### Full Video Tutorial
 

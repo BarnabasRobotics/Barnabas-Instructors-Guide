@@ -30,11 +30,12 @@ In this lesson we will wire our button and light directly to our brain (Barnabas
 
 - How code works in a robot
 - Conditional blocks in computer code
-- Wiring a button and LED 
+- Wiring a button and LED
+
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
 
 <div markdown="1">
 
-**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
 
 ### Tutorial Video
 {% include youtube.html id='bSCSOL20SIw' %}
