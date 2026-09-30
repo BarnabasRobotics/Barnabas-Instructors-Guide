@@ -17,6 +17,8 @@ In this section we will be programming our racer to move forwards, backwards, tu
 
 <div markdown="1">
 
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 ### Full Video Tutorial
 
 {% include youtube.html id='EcphrH3rvFQ' %}

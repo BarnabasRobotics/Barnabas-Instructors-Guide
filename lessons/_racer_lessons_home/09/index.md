@@ -26,6 +26,9 @@ videos:
 In this lesson you'll be challenged to program your robot through a series of challenges
 
 <div markdown="1">
+
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 ### Navigation Review
 
 {% include youtube.html id='Kr0Qempo_gI' %}{:.block-based}

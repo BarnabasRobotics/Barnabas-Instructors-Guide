@@ -21,6 +21,8 @@ In this section you will be learning how to add an ultrasonic sensor to your Bar
 
 <div markdown="1">
 
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 ### Full Tutorial Video
 
 {% include youtube.html id='vf95FwYDsv8' %}

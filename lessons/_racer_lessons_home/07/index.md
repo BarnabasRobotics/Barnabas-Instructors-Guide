@@ -13,6 +13,8 @@ videos:
 
 In this lesson we'll assemble our robot car and also mount our hardware.
 
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 ### Full Video Tutorial
 
 {% include youtube.html id='2nT8sNoHYMo' %}

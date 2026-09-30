@@ -41,6 +41,8 @@ In this lesson we will cover the basics of engineering.  Topics include:
 - Breadboarding
 - Buttons
 
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 ### Tutorial Video
 
 {% include youtube.html id='er4kNM6rLvg' %}

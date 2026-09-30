@@ -24,6 +24,8 @@ Before we get started, let’s make sure that we have all the parts.
 
 In this lesson, we’ll be learning about the tool that software engineers need to do their job and also how to set up that tool on your computer.
 
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 ### IDE - The Tool For Software Engineers
 
 To start, we need to set up your computer with an integrated development environment (IDE).  An IDE is just like any tool that allows someone to do their job.  For example, a chef needs a knife.  A car mechanic needs a wrench.  A software engineer needs their IDE.  An IDE allows a software engineer to:

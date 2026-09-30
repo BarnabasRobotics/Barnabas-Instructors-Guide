@@ -32,6 +32,8 @@ In this section we will explore how continuous servo motors are controlled.  Top
 
 <div markdown="1">
 
+**Need help?** Visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 ### Full Video Tutorial
 
 {% include youtube.html id='aPI11noSG28' %}{:.text-based}

@@ -103,6 +103,8 @@ Once you've decided on your coding style, make sure to configure your learning p
 
 Some lessons include extra resources (videos, documents, etc.).  Scroll to the bottom of the page to find them.
 
+You can also visit the [Barnabas Racer FAQ](https://shop.barnabasrobotics.com/pages/barnabas-racer-faq) for troubleshooting help and answers to common questions.
+
 <img src="fig-01_04.png" alt="fig-01_01" style="zoom:50%;" class="image center" />
 
 ### Navigate Between Lessons
