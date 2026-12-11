@@ -3,8 +3,8 @@ layout: lesson
 title: Lesson 5 &middot; Buttons, Switches and Logic Circuits
 suggested_time: 50-60 min
 videos:
-    - link: 
-      text: Buttons, Switches and Logic Circuits
+    - link: https://youtu.be/w-CQFQ1g-_4
+      text: Buttons and Logic Circuits
 ---
 
 ### What You'll Need
@@ -27,10 +27,9 @@ In this lesson we will continue our exploration of circuits and learn about:
 
 - Breadboarding
 - Buttons 
-- Switches
 - How to build an AND circuit
 - How to build an OR circuit
 
-
 ### Full Tutorial Video
 
+{% include youtube.html id='w-CQFQ1g-_4' %}
