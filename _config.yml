@@ -47,6 +47,8 @@ collections:
     output: true
   rover_lessons_home:
     output: true
+  rover_lessons_unplugged:
+    output: true
   magic_box:
     output: true
   magic_box_9th_12th:
