@@ -1,10 +1,10 @@
 ---
 layout: lesson
-title: Lesson 4 &middot; Breadboarding, Resistance, Parallel Circuits, Buttons And Switches
+title: Lesson 4 &middot; Breadboarding, Resistance and Parallel Circuits
 suggested_time: 50-60 min
 videos:
-    - link: 
-      text: Breadboarding, Resistance, Parallel Circuits, Buttons And Switches
+    - link: https://youtu.be/lLRY2_0TJZA
+      text: Breadboarding, Resistance, Parallel Circuits
 ---
 
 ### What You'll Need
@@ -26,13 +26,11 @@ In this lesson we will continue our exploration of circuits and learn about:
 - Breadboarding
 - Parallel Circuits
 - Resistance
-- Buttons
-- Switches
 
 
 ### Full Tutorial Video
 
-
+{% include youtube.html id='lLRY2_0TJZA' %}
 
 ### Bonus Activity: Going Further With Resistance
 

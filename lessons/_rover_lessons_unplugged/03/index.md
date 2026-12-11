@@ -1,6 +1,6 @@
 ---
 layout: lesson
-title: Lesson 3 &middot; Intro to circuits
+title: Lesson 3 &middot; Intro To Circuits
 suggested_time: 50-60 min
 videos:
     - link: https://youtu.be/p9O_MSUg5zU
