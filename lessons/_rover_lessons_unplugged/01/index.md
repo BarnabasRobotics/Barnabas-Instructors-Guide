@@ -1,6 +1,6 @@
 ---
 layout: lesson
-title: Lesson 1 &middot; Project Introduction
+title: Lesson 1 &middot; Rover Introduction
 suggested_time: 10-15 minutes
 ---
 

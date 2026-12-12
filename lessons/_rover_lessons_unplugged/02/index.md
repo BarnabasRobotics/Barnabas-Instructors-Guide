@@ -1,7 +1,7 @@
 ---
 layout: lesson
-title: Lesson 2 &middot; Learn The Basics Of Robotics
-suggested_time: 20-30 minutes
+title: Lesson 2 &middot; Robotics Basics
+suggested_time: 15-20 minutes
 
 reflection:
     comprehension: 
