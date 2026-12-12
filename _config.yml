@@ -57,8 +57,6 @@ collections:
     output: true
   tinker_lessons:
     output: true
-  rover_lessons_home:
-    output: true
   robot_arm:
     output: true
   robot_arm_acrylic:
