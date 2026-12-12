@@ -1,7 +1,7 @@
 ---
 layout: lesson
 title: Lesson 1 &middot; Rover Introduction
-suggested_time: 10-15 minutes
+suggested_time: 5 minutes
 ---
 
 ### What Is Barnabas Rover [Unplugged Version]
