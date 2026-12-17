@@ -11,7 +11,7 @@ videos:
 
 Before we start, make sure that you have everything that you need for this lesson.
 
-- 1 x 300-pin breadboard
+- 1 x 400-pin breadboard
 - 2 x Arduino Jumper Wires (Pin-Pin)
 - 2 x AA Battery Holders (Socket connectors)
 - 2 x AA Batteries
