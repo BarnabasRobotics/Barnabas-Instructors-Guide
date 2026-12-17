@@ -1,10 +1,10 @@
 ---
 layout: lesson
 title: Lesson 6 &middot; Build Your Car 
-suggested_time: 50-60 min
+suggested_time: 20-30 min
 videos:
-    - link: 
-      text: 
+    - link: https://youtu.be/4AEFSHyTYEU
+      text: How to build your Barnabas Rover Chassis
 ---
 
 ### What You'll Need
@@ -16,7 +16,11 @@ Before we start, make sure that you have everything that you need for this lesso
 
 ### Overview
 
-In this section we will assemble the car
+In this section we will assemble the car.
+
+### Full Tutorial Video
+
+{% include youtube.html id='4AEFSHyTYEU' %}
 
 ### Mount The Motors And Wheels
 
