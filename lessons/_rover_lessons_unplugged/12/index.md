@@ -1,10 +1,10 @@
 ---
 layout: lesson
-title: Lesson 12 &middot; Ultrasonic Sensor
+title: Lesson 12 &middot; Driving With The Dipswitch
 suggested_time: 50-60 min
 videos:
     - link: 
-      text:  Ultrasonic Sensor
+      text:  Driving With The Dipswitch
 ---
 
 ### What You'll Need
@@ -16,16 +16,17 @@ Before we start, make sure that you have everything that you need for this lesso
 - 5 x 7.5V Battery Holder
 - 5 x AA Batteries
 - Arduino Uno
-- Ultrasonic Sensor
 
 ### Overview
 
-In this lesson we will learn how an ultrasonic sensor is used to detect objects
+In this lesson we will connect the dipswitch the Arduino and use it to trigger car movements.  Topics covered include:
 
-- Theory and math behind the ultrasonic sensor
-- Examining ultrasonic sensor code
-- Testing the ultrasonic sensor with the LED
-- Navigation challenges with the ultrasonic sensor
+- Binary selection
+- How to select and trigger different car movements
+- How to adjust your wiring so that it matches the programming movements (if necessary)
+- Examining the code behind the DC driver
+- Examining the code behind the selection process
+- Navigation challenges
 
 
 ### Full Tutorial Video

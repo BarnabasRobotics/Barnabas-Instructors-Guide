@@ -1,28 +1,31 @@
 ---
 layout: lesson
-title: Lesson 13 &middot; Navigation Challenges
+title: Lesson 13 &middot; Ultrasonic Sensor
 suggested_time: 50-60 min
 videos:
-    - link: Navigation Challenges
+    - link: 
+      text:  Ultrasonic Sensor
 ---
 
 ### What You'll Need
 
 Before we start, make sure that you have everything that you need for this lesson.
 
-- Fully assembled and wired unplugged Rover
-- Masking tape
-- Objects that can stand up (i.e. books, blocks, etc.)
+- 1 x 400-pin breadboard
+- Assembled Rover Car
+- 5 x 7.5V Battery Holder
+- 5 x AA Batteries
+- Arduino Uno
+- Ultrasonic Sensor
 
 ### Overview
 
-In this lesson we use our knowledge of how to control our rover to go through a series of navigation challenges, ending with creating your own challenge and competition ideas.
+In this lesson we will learn how an ultrasonic sensor is used to detect objects
 
-- Review of all the functions that are available on our rover
-- Navigation Challenge #1:
-- Navigation Challenge #2:
-- How to  build your own obstacle course.
-- Competition ideas (time, # of moves, etc)
+- Theory and math behind the ultrasonic sensor
+- Examining ultrasonic sensor code
+- Testing the ultrasonic sensor with the LED
+- Navigation challenges with the ultrasonic sensor
 
 
 ### Full Tutorial Video

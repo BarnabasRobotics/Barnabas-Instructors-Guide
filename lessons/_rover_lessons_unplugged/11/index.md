@@ -1,10 +1,10 @@
 ---
 layout: lesson
-title: Lesson 11 &middot; Driving With The Dipswitch
+title: Lesson 11 &middot; Adding A Brain (Arduino Controller) To Our Rover
 suggested_time: 50-60 min
 videos:
     - link: 
-      text:  Driving With The Dipswitch
+      text:  Adding A Brain (Arduino Controller) To Our Rover
 ---
 
 ### What You'll Need
@@ -19,14 +19,15 @@ Before we start, make sure that you have everything that you need for this lesso
 
 ### Overview
 
-In this lesson we will connect the dipswitch the Arduino and use it to trigger car movements.  Topics covered include:
+In this lesson we will add a brain to our Rover in the form of an Arduino controller, which will be able to let our Rover act and think on its own.  Your Arduino controller Topics covered include:
 
-- Binary selection
-- How to select and trigger different car movements
-- How to adjust your wiring so that it matches the programming movements (if necessary)
-- Examining the code behind the DC driver
-- Examining the code behind the selection process
-- Navigation challenges
+- The role of a computer in a robot
+- What is physical computing
+- Wiring a button to the Arduino
+- Wiring the 4-position dipswitch to the Arduino
+- Learning about the potentiometer and wiring it to the Arduino
+- Wiring an LED + resistor and triggering it to turn  base on the potentiometer
+- Examining the code between the button, dipswitch, LED and potentiometer
 
 
 ### Full Tutorial Video
