@@ -2,7 +2,7 @@
 layout: lesson
 title: Lesson 10 &middot; DC Driver Control With Dipswitch
 suggested_time: 50-60 min
-videos:
+      videos: https://youtu.be/6WtOomuNnFc
       text: DC Driver Control With Dipswitch
 ---
 
@@ -28,4 +28,4 @@ In this lesson we will learn how a DC driver helps us control the motors fully. 
 
 ### Full Tutorial Video
 
-Coming soon
+{% include youtube.html id='6WtOomuNnFc' %}
