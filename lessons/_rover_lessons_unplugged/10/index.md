@@ -2,7 +2,8 @@
 layout: lesson
 title: Lesson 10 &middot; DC Driver Control With Dipswitch
 suggested_time: 50-60 min
-      videos: https://youtu.be/6WtOomuNnFc
+videos:
+    - link: https://youtu.be/6WtOomuNnFc
       text: DC Driver Control With Dipswitch
 ---
 
